@@ -1,23 +1,33 @@
 # The Infinite World
 
-A small first-person exploration game that runs in the browser. Wander through a procedurally built landscape, find memory fragments, meet characters, and see what waits at the edge of the world.
+The Infinite World is a 3D browser exploration game built around an open landscape, environmental storytelling, and discovery. Players explore at their own pace, meet characters, collect memory fragments, and uncover the story of the world.
 
-**Play it:** [infiniteworld1.netlify.app](https://infiniteworld1.netlify.app/)
+**Live game:** [infiniteworld1.netlify.app](https://infiniteworld1.netlify.app/)
 
-## Run locally
+## Project overview
 
-There is no build step or package install. Open `index.html` in a recent desktop browser to start the game. For the most reliable results, serve the folder with any static web server and open the local address it gives you.
+The game runs directly in a web browser and is packaged in a single `index.html` file. It does not require a build process or separate asset downloads.
+
+### Technologies
+
+- **HTML** for the game page and interface
+- **CSS** for layout, visual effects, and responsive interface elements
+- **JavaScript** for gameplay, world generation, interactions, and game systems
+- **Three.js (r128)** for 3D rendering with WebGL
+- **Web Audio API** for in-game sound and audio effects
+
+The project file includes the bundled Three.js library and its license notice. The source does not identify a particular code editor or other authoring software.
 
 ## Controls
 
-| Key | Action |
+| Input | Action |
 | --- | --- |
 | W, A, S, D | Move |
-| Mouse | Look around; drag with the left button if pointer lock is unavailable |
+| Mouse | Look around; hold the left button and drag if needed |
 | Shift | Sprint |
 | Alt | Walk slowly |
 | Space | Jump; hold while airborne to glide |
-| C | Crouch, or dive while swimming |
+| C | Crouch or dive while swimming |
 | E | Interact, talk, or read |
 | V | Switch camera view |
 | J or Tab | Open the journal |
@@ -25,18 +35,11 @@ There is no build step or package install. Open `index.html` in a recent desktop
 | Esc | Pause |
 | P | Photo mode |
 | B | Drone camera |
-| M | Mute audio |
 | F | Mount or leave the hoverbike |
+| M | Mute audio |
 
-The game also explains the controls in its in-game help panel.
+A full controls guide is also available in the game.
 
-## Put it on GitHub Pages
+## Run locally
 
-1. Create a GitHub repository and add `index.html` and this `README.md` to its root.
-2. In the repository, open **Settings → Pages**.
-3. Set the source to **Deploy from a branch**, choose your main branch and the `/ (root)` folder, then save.
-4. GitHub Pages will show the published address in the Pages settings once the site is ready.
-
-## Notes
-
-The game is self-contained: its HTML file includes the styles, game code, and bundled Three.js library, so it does not need a separate asset folder or dependency setup. The bundled Three.js license notice is included in `index.html`.
+Open `index.html` in a recent desktop browser. If the browser blocks any features when the file is opened directly, serve the folder with a local static web server and open its local address instead.
